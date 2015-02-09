@@ -1,1 +1,3 @@
-#Glossary(Work In Progress)
+##Glossary
+###Attendee
+###Group
