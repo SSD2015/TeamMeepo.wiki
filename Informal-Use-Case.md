@@ -1,8 +1,8 @@
 ##Primary Actors : Attendee
 ### UC1 : Verify the account
-* Attendee will login with the given users name/ password.
-* Attendee will be presented with set up page.
-* Attendee will setup the password.
+* Attendee will login with the given users name/ password
+* Attendee will be presented with set up page
+* Attendee will setup the password
 ### UC2 : Vote on the group
 * Attendee will login to the system.
 * After Login will be redirect to dashboard.
