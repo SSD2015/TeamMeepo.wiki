@@ -1,14 +1,21 @@
 # Framework Review
+Since there are only 2 of us. So there only 2 framework that will be review are
+- Vaadin
+- Play
 
 ## Vaadin
-*This section is written by @UncleFuxker*
-Vaadin is web framework that mostly focus on UI/UX. Also the chosen IDE for tutorial is [Eclipse](http://www.eclipse.org). As I don't have experience on developing web-sites , so I just download it as they say.
-### Function
 
+*This section is written by @UncleFuxker*  
+
+[Vaadin](https://vaadin.com) is web framework that mostly focus on UI/UX. Also, the chosen IDE for tutorial is [Eclipse](http://www.eclipse.org). As I only know basic about creating web-sites, so I just download it as they say.
+### Learning time
+Although Vaadin is focus on UI but the framework is easy enough to install, comparing to me that have no experience on web developing. 
+Also, if you need the documentation. Here is a Book of Vaadin that provide almost everything you need to get started. About community there is also a forum for discussion.
 ### UI/UX
 
-### Learning time
-
+### Function
+Vaadin is 
 ### Compatibility
 
 ***
+## Play!
