@@ -8,7 +8,7 @@
 
 [Vaadin](https://vaadin.com) is web framework that is design centric. The supported IDE is [Eclipse](http://www.eclipse.org). 
 
-### Easy to Learn
+### Learning Diffculties
 Although Vaadin is focus on UI but the framework is easy to install even if i have little experience on web developing . Also, there are documentation provided in their official site . There is a Book of Vaadin that provide tutorial . They also have online discussion board for Q/A.
 
 ### UI/UX
@@ -26,3 +26,15 @@ Vaadin did it not bad in combine code with JavaScript and HTML5. So it need some
 Vaardin is made to create nice UI. But the other function is says good for using it to make some small project to middle size. Then people may face the complexity.
 ***
 ## Play!
+*This section is written by @XMistralX*
+### Learning Diffculties
+Play is very simple framework to get started. The application prototype has done it's duty very well. It provide almost everything you need for developing application. 
+
+### Complexity
+While the system complexity is more than Vaadin. However if the developer can handle all the complexity .Play would be really simple framework to get started.  The document is quite difficult to understand. But the developing community is very active. So that can make up for its con. Also there have companies that use this framework such as LinkedIn.
+Although the complexity Play is doing good in integration and performing with big data with database such as SQL or H2.
+
+### UI/UX
+About UI/UX, Play is able to handle CSS or CoffeeScript. It also has some basic theme but not so as beautiful as Vaardin.
+### Compatibility
+In conclusion Play is really good in rapid making application and easy of learning. But not so well in beauties and complexity.  
