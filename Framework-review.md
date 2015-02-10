@@ -30,11 +30,13 @@ Vaardin is made to create nice UI. But the other function is says good for using
 ### Learning Diffculties
 Play is very simple framework to get started. The application prototype has done it's duty very well. It provide almost everything you need for developing application. 
 
+### UI/UX
+About UI/UX, Play is able to handle CSS or CoffeeScript. It also has some basic theme but not so as beautiful as Vaardin.
+
 ### Complexity
 While the system complexity is more than Vaadin. However if the developer can handle all the complexity .Play would be really simple framework to get started.  The document is quite difficult to understand. But the developing community is very active. So that can make up for its con. Also there have companies that use this framework such as LinkedIn.
 Although the complexity Play is doing good in integration and performing with big data with database such as SQL or H2.
 
-### UI/UX
-About UI/UX, Play is able to handle CSS or CoffeeScript. It also has some basic theme but not so as beautiful as Vaardin.
+
 ### Compatibility
 In conclusion Play is really good in rapid making application and easy of learning. But not so well in beauties and complexity.  
