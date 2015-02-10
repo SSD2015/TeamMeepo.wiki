@@ -34,6 +34,20 @@
 * System will verify the integrity of the token.
 * System will set the the attendee is visited the group.
 
+###UC6 : Comment the project
+* Attendee will login to the system.
+* After Login will be redirect to dashboard.
+* Attendee choose the groups menu
+* Attendee select the group to comment on
+* Attendee comment on  group.
+
+###UC7 : Rate the project
+* Attendee will login to the system.
+* After Login will be redirect to dashboard.
+* Attendee choose the groups menu
+* Attendee select the group to rate on.
+* Attendee rate the group.
+
 ##Primary Actors : Admin
 
 ### UC1 : Create User.
