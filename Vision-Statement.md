@@ -10,8 +10,10 @@ the customer want every people to get the most out of this camp by at least visi
 
 ###Problems
 The main problems is customer need application for voting in eXceed camp and that application should be able to track that before voting attendee visit every group. My proposed solution if we are going to create the dedicated web-application that have back-end and front-end. The back-end will use to create a poll for user that use front-end to see and vote on the project.
+
 ## WHAT IS IT? 
-A web-application that have two interfaces depending on which permission that the user have. 
+A web-application that have different feature depending on which permission that the user have. 
+
 ###Feature(Administrator)
 * Setup Poll
 * Giving Edit Permission(Expired in Predetermined time)
@@ -23,4 +25,24 @@ A web-application that have two interfaces depending on which permission that th
 * The Score will be differential for kind of user. 
 
 ## WHY IS IT USEFUL?
-A comparison between this proposed web-application and the Google form that use in former eXceed camp. This web-application is better because it can track that people visit every group, attendee can see the progress of voting until the time administrator defined to closed the visibility. Dedicated web-application will be better than Google form that use in the web-app last year.
+We will compare the proposed solution with the old ones.
+
+###Proposed Solution (Web-Application)
+Pro
+* Dedicated feature
+* Trackable data
+* Visible vote progress
+* Can work offline using cache
+
+Cons
+* Not as reliability as google forms
+* Server constraint
+
+
+###Old Solution(Google Forms)
+Pro
+* Reliability
+* Substantial database
+
+Cons
+* Can't work offline
