@@ -37,6 +37,8 @@ About UI/UX, Play is able to handle CSS or CoffeeScript. It also has some basic 
 While the system complexity is more than Vaadin. However if the developer can handle all the complexity .Play would be really simple framework to get started.  The document is quite difficult to understand. But the developing community is very active. So that can make up for its con. Also there have companies that use this framework such as LinkedIn.
 Although the complexity Play is doing good in integration and performing with big data with database such as SQL or H2.
 
-
 ### Compatibility
-In conclusion Play is really good in rapid making application and easy of learning. But not so well in beauties and complexity.  
+Play! compatibility is quite high because it has library for a lot of thing such as QR code. Its database integration is great because its support SQL and H2.
+
+### Conclusion
+In conclusion Play is really good in rapid application developing and learning difficulties. In the terms of design is not as good as Vaardin.
