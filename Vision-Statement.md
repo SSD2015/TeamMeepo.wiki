@@ -25,6 +25,8 @@ A web-application that have different feature depending on which permission that
 * The Score will be differential for kind of user. 
 
 ###[Mockup](https://moqups.com/supasonk@gmail.com/0sztR70B)
+* The current mock-up is just the road-map of what we going to do.
+* There will be some change apply in the future.
 
 ## WHY IS IT USEFUL?
 We will compare the proposed solution with the old ones.
