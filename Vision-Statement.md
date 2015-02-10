@@ -16,6 +16,7 @@ A web-application that have two interfaces depending on which permission that th
 * Setup Poll
 * Giving Edit Permission(Expired in Predetermined time)
 * Override Some User Data
+
 ###Feature(Attendee)
 * Vote
 * See The Groups Information.
