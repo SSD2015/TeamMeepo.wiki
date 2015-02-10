@@ -11,7 +11,7 @@ innovate and create game or application in one day in the theme that [administra
 ###Problems
 The main problems is customer need application for voting in eXceed camp because in the past eXceed camp are using Google form to taking the vote which has problems. 
 * The waiting time to vote is taking so long 
-* The internet connection is unstable 
+* The internet connection is unstable .
 * Cannot track that the user are visiting every group before voting. 
 
 
