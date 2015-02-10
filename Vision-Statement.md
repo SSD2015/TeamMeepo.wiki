@@ -24,11 +24,11 @@ A web-application that have different feature depending on which permission that
 * See The Groups Information.
 * The Score will be differential for kind of user. 
 
-<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/01%20Login%20Page.png" width="200" height="200" />
-<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/04%20Dashboard%20(User).png" width="200" height="200" />
-<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/02%20My%20Group(User).png" width="200" height="200" />
-<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/03%20Groups%20(User).png" width="200" height="200" />
-<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/05%20Option(User).png" width="200" height="200" />
+<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/01%20Login%20Page.png" width="250" height="250" />
+<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/04%20Dashboard%20(User).png" width="250" height="250" />
+<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/02%20My%20Group(User).png" width="250" height="250" />
+<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/03%20Groups%20(User).png" width="250" height="250" />
+<img src="https://github.com/SSD2015/TeamMeepo/blob/master/img/05%20Option(User).png" width="250" height="250" />
 
 
 ## WHY IS IT USEFUL?
