@@ -2,14 +2,19 @@
 The customer is Prof.Punpiti  Piamsa-nga . 
 Our target audience is junior CPSK student.
 ## WHAT IS THE NEED?  
-###Introduction
-In eXceed camp the objectives is that attendees to exchange the knowledge of the programming that they acquire from overnight project which is the signature of the eXceed camp. 
-When they finished the project the voting for the best project is commencing. Before the student can vote it will be a workshop and let everybody see what others group are doing. 
-So we can assume that if attendee are visit every group He/She will get knowledge and idea from that. The problems are some people doesn't go to visit every group.
-the customer want every people to get the most out of this camp by at least visit every group .
+This project will proposed the voting application for [eXceed Camp](https://github.com/SSD2015/TeamMeepo/wiki/Glossary).
+###What is eXceed Camp
+eXceed camp is the software development camp , arrange for prepare the first year CPSK student before transition 
+into second year , which add a lot of intensity on the subject of software process , software development and software work process. the main activity is software development in one day which give the student opportunity to
+innovate and create game or application in one day in the theme that [administrator](https://github.com/SSD2015/TeamMeepo/wiki/Glossary). determined. after this activity is complete there will be voting process to find the best project in two category which is game and application .
 
 ###Problems
-The main problems is customer need application for voting in eXceed camp and that application should be able to track that before voting attendee visit every group. My proposed solution if we are going to create the dedicated web-application that have back-end and front-end. The back-end will use to create a poll for user that use front-end to see and vote on the project.
+The main problems is customer need application for voting in eXceed camp because in the past eXceed camp are using Google form to taking the vote which has problems. 
+* The waiting time to vote is taking so long 
+* The internet connection is unstable 
+* Cannot track that the user are visiting every group before voting. 
+
+
 
 ## WHAT IS IT? 
 A web-application that have different feature depending on which permission that the user have. 
